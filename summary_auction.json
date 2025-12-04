@@ -1,0 +1,7 @@
+{
+  "steps": 50000,
+  "sim_time": 5000.0000000006585,
+  "wall_time_s": 2.5156068801879883,
+  "delivered": 10,
+  "total_packages": 50
+}
